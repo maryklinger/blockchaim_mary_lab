@@ -13,8 +13,8 @@ Descripción:
 Uso:
     python comparador_algoritmos.py <archivo.txt>
 
-Autor: <TU NOMBRE>
-Fecha: <FECHA>
+Autor: <MARY KLINGER>
+Fecha: <18-03-2026>
 """
 
 from Crypto.Cipher import AES, DES
@@ -183,16 +183,16 @@ def mostrar_observaciones():
     print("├──────────────────────────────────────────────────────────────────┤")
     print("│                                                                  │")
     print("│  1. ¿Por qué el cyphertext de DES es diferente al de AES?       │")
-    print("│     Respuesta: ________________________________________________ │")
+    print("│     Respuesta:   Respuesta: DES es diferente al de AES, porque tiene un tamaño de bloque de 64 bits y el tamaño de su llave es solo de 56 bits, además de otras características que diferencian a estos dos algoritmos, DES es más vulnerable en cuanto a los ataques de fuerza bruta. Su velocidad es más lenta en comparación al DES y actualmente se encuentra obsoleto desde 1999.  │")
     print("│                                                                  │")
     print("│  2. ¿Qué relación hay entre el tamaño de bloque y el padding?   │")
-    print("│     Respuesta: ________________________________________________ │")
+    print("│     Respuesta:   Respuesta: El padding es la técnica que se usa para agregar bytes de relleno para poder completar un tamaño de bloque, esto normalmente ocurre con AES, ya que su cifrado es en bloques de 16 bytes, por lo que no siempre alcanza dicho tamaño y es por esto que padding viene a ayudar de mejor manera el procesamiento de los datos, o bien el texto. │")
     print("│                                                                  │")
     print("│  3. ¿Por qué DES se considera inseguro hoy en día?              │")
-    print("│     Respuesta: ________________________________________________ │")
+    print("│     Respuesta: Porque el hecho de tener una llave de 56 bits, lo hace más vulnerable a los ataques de fuerza bruta, con los sistemas que se suelen ver hoy en día, las combinaciones que usa el algoritmo DES se podrían descifrar en poco tiempo. │")
     print("│                                                                  │")
     print("│  4. ¿Cuál algoritmo elegirías para una blockchain y por qué?    │")
-    print("│     Respuesta: ________________________________________________ │")
+    print("│     Respuesta: _Claramente elegiría el reemplazo de DES que en este AES-256, puesto que al tener un tamaño de llave de 256 bits, lo hace más resistente a los ataques de fuerza bruta o a los ataques que suelen verse hoy en día. En términos de seguridad, AES-256 es el más adecuados en blockchain ya que prioriza la integridad de los datos como la seguridad de estos. │")
     print("│                                                                  │")
     print("└──────────────────────────────────────────────────────────────────┘")
 
